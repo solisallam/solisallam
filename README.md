@@ -15,7 +15,7 @@ These are independent working demonstrations, built to show practical functional
 | Lumen Booking | Service selection and appointment booking workflow | [Live demo](https://booking.solisallam.com) |
 | Vertex Office | Business dashboard, projects, clients, tasks, invoices and reporting | [Live demo](https://dashboard.solisallam.com) |
 | DocFlow | Document extraction, OCR, invoice workflows, statement matching and export | [Live demo](https://documents.solisallam.com) |
-| BatchOps | Python-based Excel/CSV consolidation, validation, exception reporting and charts | Sample run: 22 input rows, 17 accepted orders, 5 exceptions |
+| BatchOps | Python-based Excel/CSV consolidation, validation, exception reporting and charts | [Source code & documentation](https://github.com/solisallam/batchops) |
 
 ## What I can help with
 
